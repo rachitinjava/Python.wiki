@@ -15,4 +15,10 @@
 * dict
 * None
 
+**In-built Function**
+* type(a)
+* print(a)
+
+> Important : In Python, everything is an object.
+
 
