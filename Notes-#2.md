@@ -13,4 +13,8 @@
 * try,except (instead of catch),finally,raise,assert
 * import,from,as,class,def,pass,global,nonlocal,lambda,del,with
 
+**Notes** 
+* only alphabet symbols
+* except first three all other contain lower case words
+
 
