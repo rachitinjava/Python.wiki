@@ -57,12 +57,24 @@ class Test(Execution)
 ---------------------------------------
 
 1. alphabet symbols (both upper case and lower case)
-    digits ( 0 to 9)
-	underscore (_)
+   digits ( 0 to 9)
+   underscore (_)
 
 2. Identifier should not start with digit.
+    total123 = 10 (This is  correct)
+    123total = 10 (This is wrong)
 
-3. 
+3. Python identifiers are case-sensitive.
+   total = 10
+   TOTAL = 10
+   Both are valid but different variable
+
+4. Keywords are not allowed as identifiers.
+    if = 10
+    def = 20
+    if, def are keywords in Python.
+
+5. There is no length limit for python identifier. But, it is not recommended to take too lengthy identifier.
 
 	
 	
